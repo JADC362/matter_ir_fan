@@ -1,0 +1,9 @@
+# PlatformIO build output and downloaded packages
+.pio/
+
+# VS Code: keep shared recommendations, ignore PlatformIO-generated files
+.vscode/*
+!.vscode/extensions.json
+
+# macOS
+.DS_Store
