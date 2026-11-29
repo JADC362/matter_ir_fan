@@ -234,7 +234,7 @@ static void setupFanCallbacks() {
 void setup() {
     Serial.begin(115200);
     delay(200);
-    Serial.println(F("\n=== alexa_fan: Matter fan spike ==="));
+    Serial.println(F("\n=== matter_ir_fan: Matter fan ==="));
 
     button.begin(pins::kButton, INPUT);
     irsend.begin();

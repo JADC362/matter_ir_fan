@@ -1,4 +1,4 @@
-# alexa_fan
+# matter_ir_fan
 
 Matter support for an IR-controlled fan, built on an **M5Stack Atom Lite** (ESP32-PICO). The Atom joins Wi-Fi, exposes itself as a Matter fan to any controller (Alexa, Apple Home, Google Home, Home Assistant), and translates each state change into presses of the fan's original IR remote.
 

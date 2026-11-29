@@ -41,7 +41,7 @@ static void showColor(uint8_t index) {
 static void printEnvironment() {
     Serial.println();
     Serial.println(F("==================================="));
-    Serial.println(F("  alexa_fan — hello world"));
+    Serial.println(F("  matter_ir_fan — hello world"));
     Serial.println(F("==================================="));
     Serial.printf("Chip          : %s rev %d, %d cores @ %lu MHz\n",
                   ESP.getChipModel(), ESP.getChipRevision(),
