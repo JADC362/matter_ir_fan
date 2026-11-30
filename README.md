@@ -1,4 +1,6 @@
-# matter_ir_fan
+# Matter IR Fan
+
+Make any IR-remote fan smart with Matter (Alexa / Apple Home / Google Home, etc).
 
 Matter support for an IR-controlled fan, built on an **M5Stack Atom Lite** (ESP32-PICO). The Atom joins Wi-Fi, exposes itself as a Matter fan to any controller (Alexa, Apple Home, Google Home, Home Assistant), and translates each state change into presses of the fan's original IR remote.
 
@@ -16,7 +18,6 @@ Shared pin map: `include/atom_lite_pins.h`.
 - VS Code with the PlatformIO IDE extension (handles toolchain, framework and libraries)
 - M5Stack Atom Lite + USB-C data cable
 - VS1838B IR receiver (sniffer only): `OUT → G33`, `GND → G`, `VCC → 3V3`
-- 2.4 GHz Wi-Fi network
 - A Matter controller (Echo, HomePod/Apple TV, Nest Hub, Home Assistant…)
 
 ## Fan Matter node
@@ -25,11 +26,7 @@ Shared pin map: `include/atom_lite_pins.h`.
 
 #### Environment variables
 
-Wi-Fi credentials are injected at build time from `.env` (git-ignored) by `scripts/load_env.py`:
-
-```sh
-cp .env.example .env
-```
+Wi-Fi credentials are injected at build time. Create a `.env` with:
 
 ```ini
 WIFI_SSID="your-ssid"
